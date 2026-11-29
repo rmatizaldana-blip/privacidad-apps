@@ -13,43 +13,101 @@ a{color:var(--accent)}hr{border:0;border-top:1px solid var(--line);margin:40px 0
 
 <section lang="es" id="es">
 <h1>Política de privacidad de Huella</h1>
-<p class="meta">Última actualización: 19 de noviembre de 2026 · <a href="#en">English</a></p>
-<p>Huella: version Flutter de la app de bienestar (todo se queda en tu dispositivo).</p>
-<div class="nota"><strong>En resumen:</strong> Huella funciona 100&nbsp;% en tu dispositivo, sin cuentas, sin servidores y sin conexión a internet. No hay anuncios ni analítica, y no vendemos ni compartimos ningún dato porque no recogemos ninguno fuera de tu propio dispositivo.</div>
+<p class="meta">Última actualización: 29 de noviembre de 2026 · <a href="#en">English</a></p>
+<p>Huella: ejercicios para entrenar la memoria y la mente, con un aviso diario de "estoy bien" y un botón de alerta para pedir ayuda a tus contactos de confianza. App de la suite Sinapsia del ecosistema.</p>
+<div class="nota"><strong>En resumen:</strong> Huella guarda tus datos solo en tu teléfono. No tiene cuentas, ni anuncios, ni analítica, y no vende tus datos. La única excepción es tu alerta de ayuda: cuando la usas, lo justo para avisar a tus contactos de confianza pasa por nuestro servicio de avisos y se borra al terminar.</div>
 <h2>Quién es el responsable</h2>
 <p>Rafael Matiz Aldana (España). Contacto: <a href="mailto:rmatizaldana@gmail.com">rmatizaldana@gmail.com</a>.</p>
-<h2>Qué datos guarda la app</h2>
-<p>Tu progreso y tus preferencias (por ejemplo, qué sesiones has hecho o los ajustes que elijas), guardados <strong>únicamente en el almacenamiento privado de tu dispositivo</strong>. Nada de esto sale de tu teléfono ni llega a ningún servidor nuestro ni de terceros.</p>
-<h2>Base legal</h2>
-<p>Tratamos estos datos con tu consentimiento, que das al usar la app, y que puedes retirar en cualquier momento borrando los datos de la app desde los ajustes de tu dispositivo.</p>
-<h2>Qué no hacemos</h2><ul><li>No exigimos crear ninguna cuenta.</li><li>No mostramos anuncios.</li><li>No usamos analítica ni rastreadores de terceros.</li><li>No vendemos ni cedemos ningún dato, porque no recogemos ninguno fuera de tu dispositivo.</li></ul>
-<h2>Permisos y para qué se usan</h2><ul><li>Ningún otro permiso para el uso normal de la app.</li></ul>
+<h2>Qué datos guarda la app</h2><ul>
+<li>Tu progreso en los ejercicios de memoria (sesiones hechas, resultados y rachas) y tus ajustes (idioma, voz, accesibilidad, recordatorios).</li>
+<li>Tus contactos de confianza para la alerta: el nombre y el teléfono que tú escribes a mano, y si han aceptado tu invitación.</li>
+<li>Tu ubicación, solo en el momento en que pulsas el botón de alerta, para incluirla en el aviso que se envía a tus contactos. No se guarda ningún historial de ubicaciones.</li>
+<li>Si activas el aviso diario ("Estoy bien hoy"): la hora límite que elijas y si ya confirmaste hoy. Si no confirmas a tiempo, se avisa a tus contactos de confianza.</li>
+<li>Tu PIN de alerta, si lo configuras, guardado solo como huella cifrada (no se puede leer).</li>
+</ul>
+<p>Todo se guarda <strong>solo en tu teléfono</strong>, en el almacenamiento privado de la app. No hay cuentas: nosotros no recibimos, no vemos y no podemos recuperar tus datos, salvo lo imprescindible de tus alertas que se explica a continuación.</p>
+<h2>Servicio de avisos (alertas)</h2><ul>
+<li>Al abrir la app, si el servicio de avisos está activo, el teléfono se registra en él con un código propio, para poder recibir las alertas de tus contactos y, de vez en cuando, avisos de novedades de la app. Las novedades se pueden apagar en los ajustes de notificaciones del teléfono sin perder las alertas.</li>
+<li>Para que tus personas de confianza reciban tus avisos aunque tu teléfono esté apagado o sin batería, la app usa un servicio de avisos: un pequeño servidor nuestro (Cloudflare, con la base de datos en Europa occidental) y el sistema de notificaciones de Google (Firebase Cloud Messaging).</li>
+<li>Qué pasa por él, y solo lo justo: el nombre que tú escribes; un código de este teléfono para poder recibir notificaciones; a quién has invitado y si ha aceptado (sin su teléfono); y, solo al pulsar la alerta o al no confirmar el aviso diario, tu ubicación (solo en la alerta) y el tipo de aviso.</li>
+<li>Qué no pasa nunca: tus números de teléfono, ni tu progreso en los ejercicios, ni nada de lo demás que guardas en la app.</li>
+<li>A quién llega: solo a los contactos que aceptaron tu invitación. A nadie más.</li>
+<li>Si a un contacto no le llega la notificación, la app abre WhatsApp o tus SMS con el mensaje ya escrito, desde tu propio teléfono, y tú pulsas «Enviar». Android no permite que una app envíe mensajes sola.</li>
+<li>Cuánto se guarda: tu ubicación se borra al cerrar la alerta (y, como mucho, 24 horas después de avisar); las invitaciones que nadie acepta, a los 30 días; y todo lo de un teléfono que lleva 13 meses sin usar la app.</li>
+<li>Cómo borrarlo: puedes escribirnos para que lo borremos del servidor.</li>
+<li>Base legal: tu consentimiento al activar las alertas e invitar a tus contactos y, en una emergencia, la protección de tus intereses vitales (RGPD art. 6.1.a y 6.1.d). Cloudflare y Google actúan como encargados del tratamiento con las garantías del RGPD.</li>
+<li>Mientras el servicio de avisos no esté activo en tu app, no pasa nada por él: las alertas salen solo por WhatsApp o SMS desde tu teléfono.</li>
+<li>No es un servicio de emergencias ni de teleasistencia: no llama al 112 ni tiene un centro de atención. Si estás en peligro, llama al número de emergencias de tu país.</li>
+</ul>
+<h2>Pasaporte del ecosistema</h2><p>Un resumen de tu actividad en los ejercicios de memoria episódica (nunca el contenido, solo que los hiciste) se comparte únicamente con otras apps de este mismo ecosistema instaladas en tu teléfono y protegidas con la misma firma, para proponerte, por ejemplo, guardar ese recuerdo en otra app. No sale de tu teléfono.</p>
+<h2>Base legal</h2><p>Tratamos tus datos con tu consentimiento, que das al instalar la app y usar cada función y que puedes retirar cuando quieras; las alertas, además, para proteger tus intereses vitales en una emergencia (RGPD art. 6.1.d).</p>
+<h2>Qué no hacemos</h2><ul><li>No pedimos que crees una cuenta.</li><li>No mostramos anuncios.</li><li>No usamos analítica ni rastreadores de terceros.</li><li>No vendemos ni cedemos tus datos.</li></ul>
+<h2>Permisos y para qué se usan</h2><ul>
+<li>Ubicación: solo al pulsar el botón de alerta, para incluirla en el aviso. Nunca en segundo plano por iniciativa de la app.</li>
+<li>Notificaciones: para el aviso diario y los recordatorios de ejercicios que tú activas.</li>
+<li>Inicio del teléfono: para volver a programar tus recordatorios y el aviso diario si reinicias el móvil.</li>
+<li>Vibración: para avisos táctiles en los ejercicios.</li>
+<li>Micrófono: lo declara una librería técnica de la app, pero Huella no lo usa — no grabamos ni escuchamos nada.</li>
+<li>Internet: se usa para el servicio de avisos cuando activas una alerta o el aviso diario; el resto de la app funciona sin conexión y no envía tus datos a ningún servidor.</li>
+</ul><p>Puedes retirar cualquier permiso en los ajustes del teléfono; la app seguirá funcionando sin esa función (salvo las alertas).</p>
+<h2>Servicios de terceros</h2><ul><li>Voz de lectura: la app usa el motor de voz de tu propio teléfono para leer en voz alta. Funciona en el dispositivo.</li></ul>
+<h2>Cuándo se comparte algo</h2><ul><li>En la alerta, la app abre tu app de mensajes con el texto y tu ubicación si el servicio de avisos no está activo; eres tú quien pulsa «enviar». La app no avisa sola a nadie ni llama a emergencias.</li><li>Alertas de seguridad: al activar una alerta o no confirmar el aviso diario, tu nombre y tu ubicación (solo en la alerta) llegan SOLO a los contactos que aceptaron tu invitación, por el servicio de avisos o, si no les llega, por WhatsApp o SMS desde tu teléfono.</li></ul>
+<h2>Menores</h2><p>Huella no está dirigida específicamente a menores de edad. No recoge datos personales de nadie, independientemente de su edad.</p>
+<h2>Aviso sobre el contenido de la app</h2><p>Huella es una herramienta de entrenamiento cognitivo. No es un test clínico ni un diagnóstico, y no sustituye la valoración de un profesional de la salud.</p>
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
-<p>Mientras tengas la app instalada. Puedes borrar los datos desde los ajustes del dispositivo (Aplicaciones → Huella → Almacenamiento → Borrar datos); al desinstalar la app se borran igual.</p>
+<p>Los datos locales se guardan mientras tengas la app instalada. Puedes borrarlos desde los ajustes del dispositivo (Aplicaciones → Huella → Almacenamiento → Borrar datos); al desinstalar la app se borran igual.</p>
 <h2>Tus derechos</h2>
-<p>Tienes derecho de acceso, rectificación, supresión, oposición, limitación y portabilidad sobre estos datos — como están solo en tu dispositivo, los ejerces tú mismo borrándolos desde sus ajustes. Puedes escribirnos para cualquier consulta y reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>) o la autoridad de tu país.</p>
-<h2>Seguridad</h2>
-<p>Los datos viven en el almacenamiento privado de la app, al que otras apps no pueden acceder. Te recomendamos proteger tu dispositivo con PIN, patrón o huella.</p>
-<h2>Cambios en esta política</h2>
-<p>Si cambia algo importante (por ejemplo, si en el futuro añadimos alguna función que envíe datos a un servidor), actualizaremos esta página antes y lo indicaremos en la app.</p>
+<p>Como tus datos están en tu teléfono, tú los controlas directamente. Tienes derecho de acceso, rectificación, supresión, oposición, limitación y portabilidad. Puedes escribirnos para cualquier consulta sobre privacidad, y reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>) o la autoridad de tu país.</p>
+<h2>Seguridad</h2><p>Los datos locales viven en el almacenamiento privado de la app, al que otras apps no pueden acceder. Las comunicaciones con nuestro servidor viajan cifradas (HTTPS). Te recomendamos proteger tu dispositivo con PIN, patrón o huella.</p>
+<h2>Cambios en esta política</h2><p>Si cambia algo importante, actualizaremos esta página antes y lo indicaremos en la app.</p>
 </section><hr>
 <section lang="en" id="en">
 <h1>Huella — Privacy Policy</h1>
-<p class="meta">Last updated: November 19, 2026 · <a href="#es">Español</a></p>
-<p>Huella: version Flutter de la app de bienestar (todo se queda en tu dispositivo).</p>
-<div class="nota"><strong>In short:</strong> Huella works 100% on your device, with no accounts, no servers and no internet connection. No ads, no analytics, and we never sell or share any data, because we don't collect any outside your own device.</div>
+<p class="meta">Last updated: November 29, 2026 · <a href="#es">Español</a></p>
+<p>Huella: memory and mind training exercises, with a daily "I'm OK" check-in and an alert button to ask trusted contacts for help. App of the Sinapsia suite of the ecosystem.</p>
+<div class="nota"><strong>In short:</strong> Huella keeps your data only on your phone. It has no accounts, no ads and no analytics, and it never sells your data. The only exception is your help alert: when you use it, the minimum needed to notify your trusted contacts goes through our alert service and is deleted when it ends.</div>
 <h2>Who is responsible</h2><p>Rafael Matiz Aldana (Spain). Contact: <a href="mailto:rmatizaldana@gmail.com">rmatizaldana@gmail.com</a>.</p>
-<h2>What data the app stores</h2>
-<p>Your progress and preferences (for example, which sessions you've done or the settings you choose), stored <strong>only in your device's private storage</strong>. None of it ever leaves your phone or reaches any server of ours or anyone else's.</p>
-<h2>Legal basis</h2>
-<p>We process this data with your consent, given by using the app, which you can withdraw at any time by clearing the app's data in your device settings.</p>
-<h2>What we don't do</h2><ul><li>We don't require an account.</li><li>We don't show ads.</li><li>We don't use third-party analytics or trackers.</li><li>We don't sell or share any data, because we don't collect any outside your device.</li></ul>
-<h2>Permissions and what they are for</h2><ul><li>No other permission for normal use of the app.</li></ul>
+<h2>What data the app stores</h2><ul>
+<li>Your progress in the memory exercises (sessions done, results and streaks) and your settings (language, voice, accessibility, reminders).</li>
+<li>Your trusted contacts for the alert: the name and phone number you type in by hand, and whether they accepted your invitation.</li>
+<li>Your location, only at the moment you press the alert button, to include it in the message sent to your contacts. No location history is kept.</li>
+<li>If you turn on the daily check-in ("I'm OK today"): the deadline time you choose and whether you already confirmed today. If you don't confirm in time, your trusted contacts are notified.</li>
+<li>Your alert PIN, if you set one, stored only as an encrypted fingerprint (it cannot be read).</li>
+</ul>
+<p>Everything is stored <strong>only on your phone</strong>, in the app's private storage. There are no accounts: we do not receive, see or recover your data, except the bare minimum of your alerts explained below.</p>
+<h2>Alert service</h2><ul>
+<li>When you open the app, if the alert service is active, the phone registers with it using its own code, so it can receive your contacts' alerts and, now and then, news about the app. You can turn off news in your phone's notification settings without losing alerts.</li>
+<li>So that your trusted people get your alerts even if your phone is off or out of battery, the app uses an alert service: a small server of ours (Cloudflare, with the database in Western Europe) and Google's notification system (Firebase Cloud Messaging).</li>
+<li>What goes through it, and only what is needed: the name you type; a code for this phone so it can receive notifications; who you invited and whether they accepted (without their phone number); and, only when you press the alert or miss the daily check-in, your location (alert only) and the type of notice.</li>
+<li>What never goes through it: your phone numbers, your exercise progress, or anything else you keep in the app.</li>
+<li>Who receives it: only the contacts who accepted your invitation. Nobody else.</li>
+<li>If a contact does not get the notification, the app opens WhatsApp or your SMS with the message ready, from your own phone, and you press "Send". Android does not let apps send messages on their own.</li>
+<li>How long it is kept: your location is deleted when the alert ends (and at most 24 hours after notifying); invitations nobody accepts, after 30 days; and everything about a phone that has not used the app for 13 months.</li>
+<li>How to delete it: you can write to us to have it removed from the server.</li>
+<li>Legal basis: your consent when you turn on alerts and invite your contacts and, in an emergency, the protection of your vital interests (GDPR Art. 6(1)(a) and 6(1)(d)). Cloudflare and Google act as processors with GDPR safeguards.</li>
+<li>While the alert service is not active in your app, nothing goes through it: alerts go out only by WhatsApp or SMS from your phone.</li>
+<li>It is not an emergency or telecare service: it does not call 112 and there is no response centre. If you are in danger, call your country's emergency number.</li>
+</ul>
+<h2>Ecosystem passport</h2><p>A summary of your activity in episodic-memory exercises (never the content, only that you did them) is shared only with other apps of this same ecosystem installed on your phone and protected by the same signature, for example to suggest saving that memory in another app. It never leaves your phone.</p>
+<h2>Legal basis</h2><p>We process your data with your consent, given by installing the app and using each feature, which you can withdraw at any time; alerts also to protect your vital interests in an emergency (GDPR Art. 6(1)(d)).</p>
+<h2>What we don't do</h2><ul><li>We don't ask you to create an account.</li><li>We don't show ads.</li><li>We don't use third-party analytics or trackers.</li><li>We don't sell or share your data.</li></ul>
+<h2>Permissions and what they are for</h2><ul>
+<li>Location: only when you press the alert button, to include it in the message. Never in the background on the app's own initiative.</li>
+<li>Notifications: for the daily check-in and the exercise reminders you turn on.</li>
+<li>Phone start-up: to reschedule your reminders and daily check-in if you restart your phone.</li>
+<li>Vibration: for haptic cues in the exercises.</li>
+<li>Microphone: declared by a technical library of the app, but Huella does not use it — we do not record or listen to anything.</li>
+<li>Internet: used for the alert service when you trigger an alert or the daily check-in; the rest of the app works offline and does not send your data to any server.</li>
+</ul><p>You can withdraw any permission in your phone's settings; the app keeps working without that feature (except alerts).</p>
+<h2>Third-party services</h2><ul><li>Read-aloud voice: the app uses your own phone's text-to-speech engine. It works on the device.</li></ul>
+<h2>When anything is shared</h2><ul><li>With the alert, the app opens your messaging app with the text and your location if the alert service is not active; you press "send". The app never alerts anyone on its own or calls emergency services.</li><li>Safety alerts: when you trigger an alert or miss the daily check-in, your name and your location (alert only) reach ONLY the contacts who accepted your invitation, through the alert service or, if it does not reach them, by WhatsApp or SMS from your phone.</li></ul>
+<h2>Children</h2><p>Huella is not specifically directed at minors. It does not collect personal data from anyone, regardless of age.</p>
+<h2>About the app's content</h2><p>Huella is a cognitive training tool. It is not a clinical test or diagnosis, and does not replace the assessment of a health professional.</p>
 <h2>Retention and deletion</h2>
-<p>While you have the app installed. You can delete the data from your device settings (Apps → Huella → Storage → Clear data); uninstalling the app does the same.</p>
+<p>Local data stays while you have the app installed. You can delete it from your device settings (Apps → Huella → Storage → Clear data); uninstalling the app does the same.</p>
 <h2>Your rights</h2>
-<p>You have the rights of access, rectification, erasure, objection, restriction and portability over this data — since it only lives on your device, you exercise them yourself by clearing it from its settings. You can contact us with any question, and lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>) or your local authority.</p>
-<h2>Security</h2><p>The data lives in the app's private storage, which other apps cannot access. We recommend protecting your device with a PIN, pattern or fingerprint.</p>
-<h2>Changes</h2><p>If anything important changes (for example, if we ever add a feature that sends data to a server), we will update this page first and say so in the app.</p>
+<p>Because your data is on your phone, you control it directly. You have the rights of access, rectification, erasure, objection, restriction and portability. You can contact us with any privacy question, and lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>) or your local authority.</p>
+<h2>Security</h2><p>Local data lives in the app's private storage, which other apps cannot access. Communication with our server travels encrypted (HTTPS). We recommend protecting your device with a PIN, pattern or fingerprint.</p>
+<h2>Changes</h2><p>If anything important changes, we will update this page first and say so in the app.</p>
 </section>
 </main></body></html>
